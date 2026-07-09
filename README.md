@@ -2,8 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20971530.svg)](https://doi.org/10.5281/zenodo.20971530)
 
-PAPPO is a research prototype for **Patch-Aware Proximal Policy Optimization**
-on tool-using coding agents.
+PAPPO is a patch-aware reinforcement learning algorithm and experimental RL framework for tool-using coding agents. It provides turn-level credit assignment, PPO training utilities, rollout extraction, critic baselines, benchmark runners, and reproducible evaluation pipelines for repository repair tasks.
 
 This repository currently publishes the final RealRepoFix-100 true-PPO evidence
 package: the runnable PPO loop, the RealRepoFix task set, deterministic baseline
